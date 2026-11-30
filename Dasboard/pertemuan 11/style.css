@@ -22,6 +22,10 @@ Body {
     z-index: 1050;
 }
 
+#sidebar.collapsed {
+    margin-left: calc(-1 * var(--sidebar-width));
+}
+
 .sidebar-nav .nav-link{
     display: flex;
     align-items: center;
